@@ -1,0 +1,6 @@
+{
+  "name": "CLIPFORGE",
+  "description": "Darmowy AI Video Clipper do tworzenia krótkich klipów z napisami w formatach YouTube Shorts, TikTok i Instagram Reels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
